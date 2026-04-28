@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday, Hala</title>
+  <meta
+    name="description"
+    content="A birthday surprise website made with love for Hala."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Manrope:wght@400;500;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+  <section class="intro-gate" data-intro-gate>
+    <div class="gate-shell">
+      <div class="gate-card">
+        <div class="gate-photo-panel">
+          <p class="gate-mini-label">private birthday archive</p>
+          <div class="polaroid">
+            <div class="polaroid-photo"></div>
+            <p class="polaroid-caption">A very cute memory lives here.</p>
+          </div>
+          <div class="plushie" aria-hidden="true">
+            <span class="plushie-head"></span>
+            <span class="plushie-body"></span>
+          </div>
+        </div>
+
+        <div class="gate-code-panel">
+          <p class="gate-mini-label">Enter passcode</p>
+          <h1 class="gate-title">One tiny secret before the surprise.</h1>
+          <p class="gate-text">
+            Type the code word or use the keypad, then unlock Hala's birthday page.
+          </p>
+
+          <div class="passcode-dots" aria-hidden="true">
+            <span class="passcode-dot" data-passcode-dot></span>
+            <span class="passcode-dot" data-passcode-dot></span>
+            <span class="passcode-dot" data-passcode-dot></span>
+            <span class="passcode-dot" data-passcode-dot></span>
+          </div>
+
+          <p class="passcode-visible" data-passcode-visible>_ _ _ _</p>
+
+          <input
+            class="gate-hidden-input"
+            type="password"
+            autocomplete="off"
+            maxlength="4"
+            data-gate-input
+            aria-label="Birthday passcode"
+          >
+
+          <div class="keypad" aria-label="Passcode keypad">
+            <button type="button" class="keypad-key" data-key="1">1</button>
+            <button type="button" class="keypad-key" data-key="2">2</button>
+            <button type="button" class="keypad-key" data-key="3">3</button>
+            <button type="button" class="keypad-key" data-key="4">4</button>
+            <button type="button" class="keypad-key" data-key="5">5</button>
+            <button type="button" class="keypad-key" data-key="6">6</button>
+            <button type="button" class="keypad-key" data-key="7">7</button>
+            <button type="button" class="keypad-key" data-key="8">8</button>
+            <button type="button" class="keypad-key" data-key="9">9</button>
+            <button type="button" class="keypad-key keypad-action" data-key="clear">C</button>
+            <button type="button" class="keypad-key" data-key="0">0</button>
+            <button type="button" class="keypad-key keypad-action" data-key="enter">OK</button>
+          </div>
+
+          <p class="gate-hint">Hint: Try our both birthday dates.</p>
+          <p class="gate-error" data-gate-error hidden>That code missed. Try again, birthday detective.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="birthday-splash" data-birthday-splash hidden>
+    <div class="birthday-splash-card">
+      <div class="birthday-scene">
+        <img
+          class="birthday-gif"
+          src="Celebrate Happy Birthday GIF by Pudgy Penguins.gif"
+          alt="Cute happy birthday animation"
+        >
+      </div>
+      <button class="splash-next" type="button" data-splash-next>NEXT</button>
+    </div>
+  </section>
+
+  <section class="ready-screen" data-ready-screen hidden>
+    <div class="ready-card">
+      <h2 class="ready-title">Are you ready for surprise?</h2>
+      <img
+        class="ready-gif"
+        src="I Love You Hearts GIF by Canticos World.gif"
+        alt="Cute hearts animation"
+      >
+      <div class="ready-actions">
+        <button class="ready-button yes" type="button" data-ready-yes>YES</button>
+        <button class="ready-button no" type="button" data-ready-no>NO</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="dare-screen" data-dare-screen hidden>
+    <div class="ready-card dare-card">
+      <h2 class="ready-title dare-title">HOW DARE YOU!</h2>
+      <img
+        class="ready-gif dare-gif"
+        src="Cat Love GIF.gif"
+        alt="Funny cat love animation"
+      >
+      <button class="ready-button dare-try" type="button" data-dare-try>TRY AGAIN</button>
+    </div>
+  </section>
+
+  <div class="page-shell" data-main-site>
+    <header class="hero">
+      <nav class="topbar">
+        <button class="signature secret-trigger" type="button">
+          for hala
+        </button>
+        <button class="music-toggle" type="button" aria-pressed="false">
+          Start the birthday music
+        </button>
+      </nav>
+
+      <div class="hero-grid">
+        <section class="hero-copy">
+          <p class="eyebrow">birthday surprise edition</p>
+          <h1>Happy Birthday, Hala.</h1>
+          <div class="sticker-row" aria-hidden="true">
+            <span class="sticker">best friend coded</span>
+            <span class="sticker alt">main character energy</span>
+          </div>
+          <p class="intro">
+            Today is all about celebrating your light, your laugh, your kindness,
+            and the way you make life feel softer and brighter for the people who
+            love you.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#reasons">Why you are unforgettable</a>
+            <a class="button secondary" href="#letter">Open your letter</a>
+          </div>
+        </section>
+
+        <aside class="hero-card">
+          <div class="phone-frame">
+            <p class="card-label">Birthday reel vibes</p>
+            <div class="phone-screen">
+              <p class="wish">
+                I hope this year surprises you in beautiful ways and gives back
+                even a little of the joy you give everyone else.
+              </p>
+              <div class="screen-tags" aria-hidden="true">
+                <span>soft heart</span>
+                <span>funniest girl alive</span>
+                <span>too iconic</span>
+              </div>
+              <div class="sparkles" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+            </div>
+            <button class="celebrate-button" type="button">Throw confetti</button>
+          </div>
+        </aside>
+      </div>
+    </header>
+
+    <main>
+      <section class="section story-band" id="reasons">
+        <div class="section-heading">
+          <p class="eyebrow">A few reasons</p>
+          <h2>Why being your friend feels like a gift</h2>
+        </div>
+
+        <div class="reason-grid">
+          <article class="reason-card reveal">
+            <p class="reason-number">01</p>
+            <h3>You bring warmth everywhere</h3>
+            <p>
+              Some people enter a room. You change the feeling of it. Things feel
+              easier, sweeter, and more alive when you are there.
+            </p>
+          </article>
+
+          <article class="reason-card reveal">
+            <p class="reason-number">02</p>
+            <h3>You make people feel seen</h3>
+            <p>
+              You notice the little things, remember what matters, and care in a
+              way that stays with people long after the moment passes.
+            </p>
+          </article>
+
+          <article class="reason-card reveal">
+            <p class="reason-number">03</p>
+            <h3>You deserve to be celebrated loudly</h3>
+            <p>
+              Your birthday is the perfect excuse to say what should probably be
+              said more often: you are deeply loved.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section spotlight">
+        <div class="spotlight-copy reveal">
+          <p class="eyebrow">Birthday mood</p>
+          <h2>Golden, joyful, and made for your smile</h2>
+          <p>
+            This page is only a small reminder of something much bigger: the world
+            is better with you in it, and your next chapter deserves beautiful
+            memories, brave dreams, and soft happy moments.
+          </p>
+        </div>
+
+        <div class="memory-board reveal" aria-label="Birthday celebration board">
+          <div class="memory-note tilt-left">
+            <p class="note-title">Favorite thing</p>
+            <p>Your laugh that makes everyone else laugh too.</p>
+          </div>
+          <div class="memory-note accent tilt-right">
+            <p class="note-title">Birthday energy</p>
+            <p>Flowers, late-night talks, music, cake, and a million smiles.</p>
+          </div>
+          <div class="memory-note tilt-left">
+            <p class="note-title">Wish for you</p>
+            <p>Peace in your heart, confidence in your dreams, and joy that lasts.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section photo-section">
+        <div class="section-heading">
+          <p class="eyebrow">Memory lane</p>
+          <h2>Moments that deserve their own little gallery</h2>
+        </div>
+
+        <div class="photo-grid">
+          <article class="photo-card reveal">
+            <img class="memory-photo" src="memory-1.jpg" alt="Favorite memory with Hala">
+            <span class="photo-badge">camera roll favorite</span>
+            <p class="photo-caption">Cutest photo together.</p>
+          </article>
+          <article class="photo-card reveal">
+            <img class="memory-photo" src="memory-2.png" alt="Beautiful photo of Hala">
+            <span class="photo-badge">certified gorgeous</span>
+            <p class="photo-caption">Looks unfairly amazing.</p>
+          </article>
+          <article class="photo-card reveal">
+           <img class="memory-photo" src="memory-3.png" alt="Funny memory with Hala">
+            <span class="photo-badge">laugh attack memory</span>
+            <p class="photo-caption">A memory that still makes me laugh.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section playful-section">
+        <div class="interactive-card reveal">
+          <p class="eyebrow">Emergency silliness</p>
+          <h2>Funny facts approved by your best friend</h2>
+          <p class="interactive-copy">
+            Because a proper birthday surprise should include at least a little chaos.
+          </p>
+          <button class="joke-button" type="button">Give me a funny surprise</button>
+          <p class="affirmation-text joke-text" data-joke-text>
+            Warning: Hala may be too pretty for normal birthday rules.
+          </p>
+        </div>
+
+        <div class="interactive-card reveal">
+          <p class="eyebrow">Secret vault</p>
+          <h2>Click here to take your gift</h2>
+          <p class="interactive-copy">
+            There is one more surprise waiting. Open the gift screen and pick a box.
+          </p>
+          <button class="gift-open-button" type="button" data-gift-open>Click here to take your gift</button>
+        </div>
+      </section>
+
+      <section class="section letter-section" id="letter">
+        <div class="section-heading">
+          <p class="eyebrow">A note for you</p>
+          <h2>Open when you want to feel extra loved</h2>
+        </div>
+
+        <button class="letter-toggle" type="button" aria-expanded="false">
+          Reveal the birthday letter
+        </button>
+
+        <article class="letter reveal-letter" hidden>
+          <p>Dear Hala,</p>
+          <p>
+            Happy Birthday to the girl who started as my school friend, became my best friend during the weirdest time of Covid, and somehow stayed the most special person even through screens, chats, and endless distance. Who knew that while the whole world was locked down, I would unlock such an amazing friendship with you?
+          </p>
+          <p>
+            From school days till matric, we were friends… but during Covid, we became something more valuable — true best friends. We became digital legends, talking for hours, sharing everything, laughing at nonsense, and making memories without even meeting. Honestly, we proved that friendship does not need daily meetings, it just needs two crazy people with internet connection.
+          </p>
+          <p>
+            You have always been my favorite cricket partner. Half of our friendship was probably built on cricket talks, match excitement, random predictions, and emotional damage from our favorite teams. If friendship had a scoreboard, our partnership would be not out forever.
+          </p>
+          <p>
+            And now look at us — after all these years, standing near our graduation of 16 years of education, both choosing CS as our degree. From school uniforms to university stress, from notebooks to coding problems, from childish jokes to grown-up dreams… we really came far.
+          </p>
+          <p>
+            This birthday is special, so I wanted to do something special too. That is why I made this special thing for you — because normal birthday wishes are too boring for someone like you. You deserve effort, creativity, and something made with heart. I wanted you to feel how important you are and how much your friendship means to me.
+          </p>
+          <p>
+            Thank you for being part of my life story, Hala. Thank you for every laugh, every conversation, every memory, and every moment of support. Even though we have not met in years, you have always remained close. Some people live nearby but stay far, and some people stay far but remain close to the heart. You are the second one.
+          </p>
+          <p>
+            Stay happy, stay successful, stay kind, and stay the same beautifully crazy Hala I know. May this year bring you success, peace, laughter, and all the happiness you deserve. And yes… when we finally meet after years, I expect a proper celebration and no network issues this time.
+          </p>
+          <p>Happy Birthday once again to my best friend, my cricket partner, my CS partner, and one of the best people life gave me.</p>
+          <p>From your favorite person (obviously me) 😌</p>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <section class="gift-screen" data-gift-screen hidden>
+    <div class="gift-card">
+      <p class="eyebrow">Gift for you</p>
+      <h2>Pick a box to open</h2>
+      <p class="interactive-copy gift-copy">Click any gift to reveal a little surprise.</p>
+      <div class="gift-grid">
+        <button class="gift-box" type="button" data-gift-box="0" aria-label="Open gift one">
+          <span class="gift-lid"></span>
+          <span class="gift-ribbon vertical"></span>
+          <span class="gift-ribbon horizontal"></span>
+        </button>
+        <button class="gift-box" type="button" data-gift-box="1" aria-label="Open gift two">
+          <span class="gift-lid"></span>
+          <span class="gift-ribbon vertical"></span>
+          <span class="gift-ribbon horizontal"></span>
+        </button>
+        <button class="gift-box" type="button" data-gift-box="2" aria-label="Open gift three">
+          <span class="gift-lid"></span>
+          <span class="gift-ribbon vertical"></span>
+          <span class="gift-ribbon horizontal"></span>
+        </button>
+      </div>
+      <p class="gift-note">click any gift to open</p>
+      <button class="gift-close-button" type="button" data-gift-back>Main Page</button>
+      <div class="gift-message" data-gift-message hidden></div>
+      <button class="gift-close-button" type="button" data-gift-close hidden>Back to page</button>
+    </div>
+  </section>
+
+  <section class="candle-screen" data-candle-screen hidden>
+    <div class="candle-card">
+      <h2 class="candle-title">Happy Birthday Dear</h2>
+      <div class="birthday-cake-container">
+        <img
+          src="cake-lit.png"
+          id="cake-lit"
+          class="cake-image"
+          alt="Birthday cake with lit candles"
+        >
+        <img
+          src="cake-blown.png"
+          id="cake-blown"
+          class="cake-image"
+          alt="Birthday cake candles blown out"
+          hidden
+        >
+      </div>
+      <button class="candle-action" type="button" data-candle-action>BLOW</button>
+    </div>
+  </section>
+
+  <section class="note-screen" data-note-screen hidden>
+    <div class="gift-card mini-card">
+      <p class="eyebrow">Gift two</p>
+      <h2>Pick a card from the jar</h2>
+      <p class="interactive-copy gift-copy">Click any card and a new photo screen will open.</p>
+      <div class="note-jar" aria-hidden="true">
+        <span class="jar-lid"></span>
+        <button class="jar-card paper-one" type="button" data-photo-pick="0">1</button>
+        <button class="jar-card paper-two" type="button" data-photo-pick="1">2</button>
+        <button class="jar-card paper-three" type="button" data-photo-pick="2">3</button>
+      </div>
+      <button class="gift-close-button" type="button" data-note-close>Back</button>
+    </div>
+  </section>
+
+  <section class="photo-screen" data-photo-screen hidden>
+    <div class="gift-card mini-card photo-card-screen">
+      <p class="eyebrow">Gift two</p>
+      <h2>Picture for Hala</h2>
+      <p class="interactive-copy gift-copy photo-quote">
+        Some memories are too pretty to stay in the jar.
+      </p>
+      <button class="gift-close-button photo-back-button" type="button" data-photo-close>Back</button>
+      <div class="photo-frame large-photo-frame">
+        <div class="photo-placeholder-text" data-photo-placeholder>
+          Add Hala's pictures as `hala-1.jpg`, `hala-2.jpg`, and `hala-3.jpg` in the project folder.
+        </div>
+        <img class="hala-photo-preview" data-hala-photo-preview alt="Hala photo preview" hidden>
+      </div>
+    </div>
+  </section>
+
+  <section class="heart-screen" data-heart-screen hidden>
+    <div class="gift-card mini-card">
+      <p class="eyebrow">Gift three</p>
+      <h2>Pick a heart</h2>
+      <p class="interactive-copy gift-copy">Each heart hides a tiny surprise for the birthday girl.</p>
+      <div class="heart-grid">
+        <button class="heart-pick" type="button" data-heart-pick="0" aria-label="Open heart one">&#10084;</button>
+        <button class="heart-pick" type="button" data-heart-pick="1" aria-label="Open heart two">&#10084;</button>
+        <button class="heart-pick" type="button" data-heart-pick="2" aria-label="Open heart three">&#10084;</button>
+      </div>
+      <div class="gift-message" data-heart-message hidden></div>
+      <button class="gift-close-button" type="button" data-heart-close hidden>Back</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
